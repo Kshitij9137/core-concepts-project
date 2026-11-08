@@ -8,7 +8,6 @@ from calculator import add, divide, multiply, subtract
 from text_utils import factorial, is_palindrome, word_frequency
 from todo import TodoList
 
-
 class TestCalculator(unittest.TestCase):
     def test_basic(self):
         self.assertEqual(add(2, 3), 5)
@@ -19,7 +18,6 @@ class TestCalculator(unittest.TestCase):
     def test_divide_by_zero(self):
         with self.assertRaises(ValueError):
             divide(1, 0)
-
 
 class TestTodo(unittest.TestCase):
     def test_add_and_complete(self):
@@ -36,7 +34,6 @@ class TestTodo(unittest.TestCase):
     def test_missing_id(self):
         with self.assertRaises(KeyError):
             TodoList().complete(99)
-
 
 class TestTextUtils(unittest.TestCase):
     def test_palindrome(self):
